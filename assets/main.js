@@ -174,7 +174,7 @@
   });
 })();
 
-/* Défilement fluide des outils Produire avec AI : pause au survol / au toucher */
+/* Défilement fluide des outils de l’assistant IA : pause au survol / au toucher */
 (function () {
   var mq = document.querySelector(".tmarq"); if (!mq) return;
   var t;
@@ -187,7 +187,7 @@
   mq.addEventListener("touchend", function () { t = setTimeout(function () { pause(false); }, 2500); }, { passive: true });
 })();
 
-/* ---------- Carrousel coverflow Produire avec AI ---------- */
+/* ---------- Carrousel coverflow de l’assistant IA ---------- */
 (function () {
   var root = document.querySelector(".aic"); if (!root) return;
   var stage = root.querySelector(".aic-stage"), slides = [].slice.call(root.querySelectorAll(".aic-slide")),

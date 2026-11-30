@@ -1,6 +1,6 @@
 # Méliès — site vitrine
 
-Site de présentation de **Méliès Production Technologies** (Sfax, Tunisie) : marketplace audiovisuelle (studios, matériel, prestataires) et agent IA « Produire avec AI ».
+Site de présentation de **Méliès Production Technologies** (Sfax, Tunisie) : place de marché de la photo et de la vidéo (studios, matériel, prestataires), avec un assistant IA qui donne la marche à suivre.
 
 ## Technique
 

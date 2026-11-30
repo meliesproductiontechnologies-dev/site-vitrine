@@ -963,3 +963,7 @@ h1 em, h2 em{font-style:normal;font-weight:800;font-variation-settings:normal}
 .avatar img{display:block;width:100%;height:100%;object-fit:cover;border-radius:50%}
 /* v71 équipe : 3 colonnes x 2 lignes */
 @media(min-width:1001px){#equipe .team{grid-template-columns:repeat(3,minmax(0,1fr))}#equipe .team>.person{grid-column:auto!important}}
+
+/* v73 contenu marketplace photo & vidéo : 12 cartes IA */
+.tlane{animation-duration:60s}
+@media(max-width:720px){.tlane{animation-duration:50s}}
