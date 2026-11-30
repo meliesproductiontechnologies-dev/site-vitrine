@@ -967,3 +967,21 @@ h1 em, h2 em{font-style:normal;font-weight:800;font-variation-settings:normal}
 /* v73 contenu marketplace photo & vidéo : 12 cartes IA */
 .tlane{animation-duration:60s}
 @media(max-width:720px){.tlane{animation-duration:50s}}
+
+/* v74 responsive : aucune colonne ne peut dépasser l'écran (texte long, e-mails) */
+.contact .grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+@media(max-width:860px){.contact .grid{grid-template-columns:minmax(0,1fr)}}
+.grid>*, .sides>*, .scale>*, .plans>*, .dcards>*, .icards>*, .prod>*, .road>*, .stats>*, .team>*, .fgrid>*{min-width:0}
+.cinfo a, .cinfo span, .fgrid a, .faq p{overflow-wrap:anywhere}
+img, video, svg{max-width:100%}
+.f{min-width:0;max-width:100%}
+.f .two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+@media(max-width:860px){.f .two{grid-template-columns:minmax(0,1fr)}}
+.f label{min-width:0}
+.f input, .f select, .f textarea{width:100%;max-width:100%;min-width:0;box-sizing:border-box}
+.f select{text-overflow:ellipsis}
+
+/* v75 tablettes et grands écrans */
+@media(min-width:601px) and (max-width:1000px){#equipe .team{grid-template-columns:repeat(2,minmax(0,1fr))}#equipe .team>.person{grid-column:auto!important}}
+@media(min-width:1800px){html{font-size:112.5%}:root{--max:1360px}}
+@media(min-width:2300px){html{font-size:125%}:root{--max:1520px}}
