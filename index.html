@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Méliès - De l'idée à la production : plateforme SaaS audiovisuelle</title>
+<meta name="description" content="Méliès connecte les projets audiovisuels aux ressources nécessaires pour les réaliser : marketplace de studios, matériel et professionnels, et agent IA de préproduction. Sfax, Tunisie.">
+<meta name="theme-color" content="#C9A227">
+<link rel="canonical" href="https://www.melies.tn/">
+<link rel="icon" type="image/png" href="assets/symbol.png">
+<link rel="apple-touch-icon" href="assets/symbol.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Méliès Production Technologies">
+<meta property="og:title" content="Méliès - De l'idée à la production. Tout commence sur Méliès.">
+<meta property="og:description" content="La plateforme qui connecte les projets audiovisuels aux ressources nécessaires pour les réaliser.">
+<meta property="og:url" content="https://www.melies.tn/">
+<meta property="og:image" content="https://www.melies.tn/assets/og-image.png">
+<meta property="og:locale" content="fr_TN">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@650;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css?v=72">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Méliès Production Technologies","alternateName":"Méliès","url":"https://www.melies.tn/","logo":"https://www.melies.tn/assets/logo-company.png","description":"Plateforme SaaS audiovisuelle : préproduction assistée par IA et marketplace de studios, équipements et prestataires.","address":{"@type":"PostalAddress","addressLocality":"Sfax","addressCountry":"TN"}}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<div class="progress" id="progress"></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-search" viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5 14 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-scatter" viewBox="0 0 24 24"><circle cx="5" cy="6" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="12" cy="18" r="2"/><path d="M7 7l3.5 9M17 6.5l-4 10M7 6h10"/></symbol>
+  <symbol id="i-files" viewBox="0 0 24 24"><path d="M7 3h7l4 4v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><path d="M14 3v4h4M8 12h8M8 16h5"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M6 14l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-spark1" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM18 16l.8 2.2L21 19l-2.2.8L18 22l-.8-2.2L15 19l2.2-.8z"/></symbol>
+  <symbol id="i-spark2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h6"/><circle cx="18" cy="16" r="3"/></symbol>
+  <symbol id="i-spark3" viewBox="0 0 24 24"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="M8.7 10.6l6.6-3.2M8.7 13.4l6.6 3.2"/></symbol>
+  <symbol id="i-spark4" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></symbol>
+</svg>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Méliès - accueil"><img src="assets/logo-melies.png" alt="Méliès" width="87" height="40"></a>
+    <nav id="menu" aria-label="Navigation principale">
+      <a href="#probleme">Le problème</a>
+      <a href="#solution">La solution</a>
+      <a href="#marketplace">Marketplace</a>
+      <a href="#ia">Produire avec AI</a>
+      <a href="#parcours">Le parcours</a>
+      <a href="#tarifs">Tarifs</a>
+      <a href="#avancement">Avancement</a>
+      <a href="#equipe">Équipe</a>
+    </nav>
+    <div class="actions">
+      <a class="btn btn-gold demo" href="#contact">Demander une démo</a>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 20 20"><path d="M3 6h14M3 14h14"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="wrap grid">
+    <div>
+      <span class="eyebrow">Plateforme audiovisuelle · Web & Mobile</span>
+      <h1>De l'idée à la production. <em>Tout commence sur Méliès.</em></h1>
+      <p class="lead">La plateforme qui connecte les projets audiovisuels aux ressources nécessaires pour les réaliser.</p>
+      <div class="cta">
+        <a class="btn btn-gold" href="#solution"><span>Découvrir la plateforme</span><svg><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-ghost" href="#contact">Demander une démonstration</a>
+      </div>
+      <p class="note"><i></i><span>Méliès est en cours de développement : le prototype présente une partie des interfaces.</span></p>
+    </div>
+
+    <div class="stage rv">
+      <div class="browser">
+        <div class="bar"><i></i><i></i><i></i><span>melies.tn</span></div>
+        <img src="assets/capture-home.jpg?v=2" width="1600" height="727" alt="Capture de la plateforme Méliès : recommandations, studios, matériel et prestataires, avec recherche par lieu, date et budget" fetchpriority="high">
+      </div>
+      <div class="float ai">
+        <div class="aib"><b>MÉLIÈS</b><u>AI</u></div>
+        <div class="typing">Brief : pub 30 s, ambiance chaleureuse, 2 jours de tournage…</div>
+        <span class="tag">Découpage · Budget · Besoins</span>
+      </div>
+      <div class="float req">
+        <div class="okdot"><i><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></i>Demande envoyée</div>
+        <div class="typing" style="margin-top:.3rem">Studio cyclo · 2 jours</div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap who rv">
+    <div class="who-grid">
+      <a class="who-card" href="#solution" data-goto="dem"><span class="who-ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg></span><h2>Un demandeur</h2><b>Je cherche des ressources pour produire.</b><p>Vous avez un projet audiovisuel à réaliser ? Préparez-le avec notre assistant IA et trouvez les studios, équipements, espaces créatifs et professionnels dont vous avez besoin.</p></a>
+      <a class="who-card" href="#solution" data-goto="off"><span class="who-ic"><svg viewBox="0 0 24 24"><path d="M3 7h18v12H3zM3 11h18M8 7v4M16 7v4"/></svg></span><h2>Un offreur</h2><b>Je propose des ressources audiovisuelles.</b><p>Vous proposez des ressources audiovisuelles ? Présentez votre activité, développez votre visibilité et recevez des demandes de professionnels.</p></a>
+    </div>
+    <p class="who-close">Méliès réunit les deux côtés de l'industrie audiovisuelle sur une seule plateforme.</p>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="strip" aria-hidden="true">
+  <div class="marquee">
+    <span>Brief</span><span>Traitement</span><span>Scénario</span><span>Découpage</span><span>Storyboard</span><span>Budget</span><span>Planning de tournage</span><span>Studios</span><span>Matériel</span><span>Réservation</span>
+    <span>Brief</span><span>Traitement</span><span>Scénario</span><span>Découpage</span><span>Storyboard</span><span>Budget</span><span>Planning de tournage</span><span>Studios</span><span>Matériel</span><span>Réservation</span>
+  </div>
+</div>
+
+<!-- PROBLEME -->
+<section id="probleme" class="paper">
+  <div class="wrap">
+    <div class="center rv"><span class="eyebrow both">01. Le problème</span><h2>Deux côtés d'une même industrie. <em>Des difficultés qui se rejoignent.</em></h2><p class="lead">La production audiovisuelle repose sur la rencontre entre ceux qui ont des projets à réaliser et ceux qui disposent des ressources pour les concrétiser.</p></div>
+    <div class="sides">
+      <article class="side  rv">
+        <span class="eyebrow">Demandeurs</span>
+        <h3>Vous avez un projet audiovisuel à produire. Mais où trouver les bonnes ressources ?</h3>
+        <details class="who-acc"><summary><span>Qui sont-ils ?</span></summary><ul class="who-list"><li>Sociétés de production et producteurs indépendants.</li><li>Réalisateurs et équipes de tournage.</li><li>Agences de communication et de publicité.</li><li>Entreprises, marques, institutions et associations.</li><li>Photographes, vidéastes et créateurs de contenu.</li><li>Étudiants et établissements de formation audiovisuelle.</li></ul></details>
+        <h4>Leurs difficultés</h4>
+        <div class="difs"><details class="dif"><summary><b>Trouver les bonnes ressources</b></summary><p>Studios, matériel, lieux de tournage et techniciens sont recherchés à travers des groupes Facebook, WhatsApp, recommandations et contacts personnels. L'information est dispersée et la recherche prend du temps.</p></details><details class="dif"><summary><b>Comparer les offres</b></summary><p>Les informations sur les équipements, services, tarifs, disponibilités et conditions sont rarement centralisées dans un format homogène.</p></details><details class="dif"><summary><b>Préparer une production</b></summary><p>Brief, traitement, scénario, découpage, storyboard, budget et planning sont souvent préparés séparément, avec plusieurs outils et fichiers.</p></details><details class="dif"><summary><b>Passer du projet à sa réalisation</b></summary><p>Une fois le projet préparé, il faut encore identifier les ressources humaines, techniques et logistiques nécessaires, puis recommencer les recherches manuellement.</p></details></div>
+        <p class="side-res">Résultat : du temps perdu, une coordination complexe et des difficultés à mobiliser les bonnes ressources au bon moment.</p>
+      </article>
+      <article class="side alt rv">
+        <span class="eyebrow">Offreurs</span>
+        <h3>Vous disposez de ressources audiovisuelles. Mais comment atteindre les bons clients ?</h3>
+        <details class="who-acc"><summary><span>Qui sont-ils ?</span></summary><ul class="who-list"><li>Propriétaires de studios de tournage et de photographie.</li><li>Studios podcast et espaces créatifs.</li><li>Loueurs de caméras, optiques, éclairage, son et machinerie.</li><li>Freelances et techniciens de l'audiovisuel.</li><li>Chefs opérateurs, cadreurs, monteurs, ingénieurs du son et régisseurs.</li><li>Équipes de production et prestataires spécialisés.</li></ul></details>
+        <h4>Leurs difficultés</h4>
+        <div class="difs"><details class="dif"><summary><b>Manque de visibilité spécialisée</b></summary><p>La visibilité repose souvent sur le bouche-à-oreille, les réseaux personnels et les publications sur les réseaux sociaux.</p></details><details class="dif"><summary><b>Offres dispersées</b></summary><p>Présenter ses services, équipements, spécialités et conditions sur plusieurs canaux rend l'offre difficile à consulter et à comparer.</p></details><details class="dif"><summary><b>Demandes peu structurées</b></summary><p>Les demandes reçues ne précisent pas toujours les dates, la durée, les besoins techniques, le type de production ou le budget.</p></details><details class="dif"><summary><b>Gestion chronophage</b></summary><p>Les prestataires doivent répondre aux mêmes questions, transmettre les mêmes informations et gérer les demandes à travers plusieurs canaux.</p></details></div>
+        <p class="side-res">Résultat : une visibilité limitée, des opportunités difficiles à capter et du temps consacré à la gestion manuelle des demandes.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUTION -->
+<section id="solution">
+  <div class="wrap">
+    <div class="center rv"><span class="eyebrow both">02. La solution</span><h2>Une seule plateforme pour connecter <em>la demande et l'offre audiovisuelle.</em></h2><p class="lead">Méliès apporte une réponse aux deux côtés du marché grâce à deux composantes complémentaires : une marketplace audiovisuelle et un agent IA dédié à la préproduction.</p></div>
+    <div class="sol rv">
+      <div class="seg" role="tablist" aria-label="Solution">
+        <button role="tab" aria-selected="true" data-tab="dem"><b>Pour les demandeurs</b><span>Préparer, trouver, produire</span></button>
+        <button role="tab" aria-selected="false" data-tab="off"><b>Pour les offreurs</b><span>Présenter, être découvert, recevoir</span></button>
+      </div>
+      <div>
+        <div class="panel" id="p-dem" role="tabpanel">
+          <h3>Préparez vos projets. Trouvez les ressources. Passez à la production.</h3>
+          <p class="lead">Méliès accompagne les professionnels et clients audiovisuels dans les étapes qui précèdent le tournage et la recherche des moyens nécessaires.</p>
+          <div class="blks">
+            <details class="blk rv"><summary><h4>1. Préparez votre projet avec Produire avec AI</h4></summary><div class="blk-body"><p>Un agent IA spécialisé dans la préproduction audiovisuelle, conçu pour accompagner la création et l'organisation des documents de production :</p><ul class="ticks cols"><li>Brief et cadrage du projet.</li><li>Traitement et scénario.</li><li>Découpage technique.</li><li>Storyboard et shot list.</li><li>Budget prévisionnel.</li><li>Planning de tournage.</li><li>Identification des besoins humains et techniques.</li></ul></div></details>
+            <details class="blk rv"><summary><h4>2. Découvrez les ressources sur la marketplace</h4></summary><div class="blk-body"><p>Accédez à un catalogue spécialisé pour rechercher :</p><ul class="ticks cols"><li>Studios et espaces de tournage.</li><li>Matériel audiovisuel.</li><li>Freelances et techniciens.</li><li>Équipes et prestataires spécialisés.</li></ul><p class="blk-c">Recherchez selon les catégories et les critères disponibles, consultez les fiches et comparez les ressources.</p></div></details>
+            <details class="blk rv"><summary><h4>3. Envoyez et suivez vos demandes</h4></summary><div class="blk-body"><p>Transmettez des demandes structurées aux prestataires et suivez les réponses depuis votre environnement Méliès, selon les fonctionnalités disponibles.</p></div></details>
+          </div>
+          <div class="disclaimer adv"><span>Votre avantage : moins de dispersion entre la préparation du projet et la recherche des ressources nécessaires à sa réalisation.</span></div>
+        </div>
+        <div class="panel" id="p-off" role="tabpanel" hidden>
+          <h3>Présentez vos ressources. Développez votre visibilité. Recevez des demandes.</h3>
+          <p class="lead">Méliès offre aux studios, loueurs, freelances et prestataires un environnement professionnel dédié à leur activité.</p>
+          <div class="blks">
+            <details class="blk rv"><summary><h4>1. Présentez votre activité</h4></summary><div class="blk-body"><p>Créez votre profil professionnel et valorisez vos studios, équipements, espaces, services et spécialités.</p></div></details>
+            <details class="blk rv"><summary><h4>2. Soyez découvert par les demandeurs</h4></summary><div class="blk-body"><p>Intégrez un catalogue audiovisuel où les producteurs, agences, créateurs et clients peuvent rechercher les ressources correspondant à leurs projets.</p></div></details>
+            <details class="blk rv"><summary><h4>3. Recevez des demandes structurées</h4></summary><div class="blk-body"><p>Accédez à des demandes contextualisées autour d'un besoin, d'une période et d'un projet, et organisez leur suivi selon les fonctionnalités de votre abonnement.</p></div></details>
+          </div>
+          <div class="disclaimer adv"><span>Votre avantage : une visibilité spécialisée et un environnement conçu pour faciliter la présentation de vos ressources et la gestion des demandes professionnelles.</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARKETPLACE -->
+<section id="marketplace" class="paper">
+  <div class="wrap">
+    <div class="center rv"><span class="eyebrow both">03. La marketplace</span><h2>Toutes les ressources audiovisuelles <em>au même endroit.</em></h2><p class="lead">Fini les recherches dispersées entre groupes, publications et conversations privées. Méliès centralise la découverte des ressources nécessaires à la production audiovisuelle.</p></div>
+
+    <div class="mp rv">
+      <div class="mp-left">
+        <div class="mp-cats" role="tablist" aria-label="Catégories de la marketplace">
+          <button type="button" class="mp-cat" role="tab" id="mpt-studios" data-mp="studios" aria-selected="true" aria-controls="mp-panel"><svg class="ic" viewBox="0 0 24 24"><path d="M3 7h18v12H3zM3 11h18M8 7v4M16 7v4"/></svg><b>Studios</b><span>Lieux de tournage, espaces de création et lieux spécialisés.</span></button>
+          <button type="button" class="mp-cat" role="tab" id="mpt-materiel" data-mp="materiel" aria-selected="false" aria-controls="mp-panel"><svg class="ic" viewBox="0 0 24 24"><path d="M3 8h12v8H3zM15 11l6-3v8l-6-3"/></svg><b>Matériel</b><span>Caméras, optiques, éclairage, son, machinerie, drones et accessoires.</span></button>
+          <button type="button" class="mp-cat" role="tab" id="mpt-prestataires" data-mp="prestataires" aria-selected="false" aria-controls="mp-panel"><svg class="ic" viewBox="0 0 24 24"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21a8 8 0 0 1 16 0"/></svg><b>Professionnels</b><span>Techniciens, freelances, équipes de tournage et prestataires audiovisuels.</span></button>
+        </div>
+        <div class="mp-cta">
+          <a class="btn btn-gold" href="#contact">Découvrir la marketplace</a>
+          <a class="btn btn-ghost" href="#contact">Rejoindre comme offreur</a>
+        </div>
+      </div>
+
+      <div class="mp-demo" id="mp-panel" role="tabpanel" aria-live="polite" aria-labelledby="mpt-studios">
+        <div class="bar"><i></i><i></i><i></i><span>melies.tn / <b id="mp-path">studios</b></span></div>
+        <img class="mp-shot" id="mp-img" src="assets/capture-studios.jpg" width="1600" height="726" loading="lazy" alt="Capture de la marketplace Méliès : barre de recherche Quoi, Où, Quand, Budget et fiches de prestataires avec prix, note et bouton Réservez">
+      </div>
+    </div>
+
+    <div class="mp-steps rv">
+      <div><span class="n">1</span><b>Rechercher</b><p>Indiquez le type de ressource, la localisation, les dates et votre budget.</p></div><div><span class="n">2</span><b>Comparer</b><p>Consultez les profils et les informations disponibles.</p></div><div><span class="n">3</span><b>Demander</b><p>Envoyez une demande structurée au prestataire.</p></div><div><span class="n">4</span><b>Suivre</b><p>Consultez les réponses et l'évolution de vos demandes.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- IA -->
+<section id="ia">
+  <div class="wrap">
+    <div class="center rv"><span class="eyebrow both">04. Produire avec AI</span><h2>L'intelligence artificielle au service de <em>la préproduction audiovisuelle.</em></h2><p class="lead">Préparer une production ne se limite pas à écrire un scénario. Il faut transformer une idée en documents, en plans de travail et en besoins concrets.</p></div>
+    <p class="tools-sub rv">Un environnement dédié aux métiers de l'audiovisuel.</p>
+    <div class="tmarq rv" role="region" aria-label="Outils Produire avec AI"><div class="tlane"><article class="tcard"><span class="tnum">01</span><b>Brief</b><span class="tdesc">Structurez l'idée, les objectifs, le format et les contraintes du projet.</span></article><article class="tcard"><span class="tnum">02</span><b>Logline</b><span class="tdesc">Phrase d'accroche et synopsis du projet</span></article><article class="tcard"><span class="tnum">03</span><b>Traitement</b><span class="tdesc">Développez l'univers, l'approche narrative et les intentions créatives.</span></article><article class="tcard"><span class="tnum">04</span><b>Scénario</b><span class="tdesc">Organisez les scènes et les séquences.</span></article><article class="tcard"><span class="tnum">05</span><b>Analyse</b><span class="tdesc">Analyse scène par scène du scénario</span></article><article class="tcard"><span class="tnum">06</span><b>Découpage</b><span class="tdesc">Préparez les plans et les besoins techniques.</span></article><article class="tcard"><span class="tnum">07</span><b>Storyboard</b><span class="tdesc">Visualisez les intentions de mise en scène.</span></article><article class="tcard"><span class="tnum">08</span><b>Shot List</b><span class="tdesc">Liste technique des plans</span></article><article class="tcard"><span class="tnum">09</span><b>Dépouillement</b><span class="tdesc">Décors, personnages et éléments — feuille AD</span></article><article class="tcard"><span class="tnum">10</span><b>Budget</b><span class="tdesc">Structurez les postes de dépenses prévisionnels.</span></article><article class="tcard"><span class="tnum">11</span><b>Planning</b><span class="tdesc">Organisez les étapes et le calendrier de production.</span></article><article class="tcard"><span class="tnum">12</span><b>Feuille de service</b><span class="tdesc">Feuille de service journalière de tournage</span></article><article class="tcard"><span class="tnum">13</span><b>Besoins de production</b><span class="tdesc">Identifiez les besoins en lieux, studios, matériel, techniciens et prestations.</span></article><article class="tcard"><span class="tnum">14</span><b>Note de casting</b><span class="tdesc">Profils, critères et short-list des comédiens</span></article><article class="tcard"><span class="tnum">15</span><b>Fiche personnage</b><span class="tdesc">Arc, motivation, costume et notes de jeu</span></article><article class="tcard"><span class="tnum">16</span><b>Note de repérage</b><span class="tdesc">Lieux repérés, contraintes et contacts</span></article><article class="tcard"><span class="tnum">17</span><b>Note de décor</b><span class="tdesc">Ambiance, éléments clés et budget décor</span></article><article class="tcard"><span class="tnum">18</span><b>Costumes & maquillage</b><span class="tdesc">Silhouettes, palettes et continuité vestimentaire</span></article><article class="tcard"><span class="tnum">19</span><b>Plan caméra & lumière</b><span class="tdesc">Axes, objectifs, mouvements et lumière</span></article><article class="tcard"><span class="tnum">20</span><b>Plan sonore</b><span class="tdesc">Ambiances, dialogues et design sonore</span></article><article class="tcard"><span class="tnum">21</span><b>Liste d'accessoires</b><span class="tdesc">Accessoires par scène et responsables</span></article><article class="tcard"><span class="tnum">22</span><b>Liste de matériel</b><span class="tdesc">Caméra, grip, électricité et location</span></article><article class="tcard"><span class="tnum">23</span><b>Risques & sécurité</b><span class="tdesc">Risques identifiés, EPI et procédures</span></article><article class="tcard"><span class="tnum">24</span><b>Fiche de continuité</b><span class="tdesc">Scripte, props, costumes et raccords</span></article><article class="tcard"><span class="tnum">25</span><b>Rapport caméra</b><span class="tdesc">Plans tournés, cartes et incidents techniques</span></article><article class="tcard"><span class="tnum">26</span><b>Rapport son</b><span class="tdesc">Prises son, problèmes et fichiers</span></article><article class="tcard"><span class="tnum">27</span><b>Rapport journalier</b><span class="tdesc">Synthèse de journée de production</span></article><article class="tcard"><span class="tnum">28</span><b>Note de montage</b><span class="tdesc">Structure, rythme et intentions de coupe</span></article><article class="tcard"><span class="tnum">29</span><b>Note musicale</b><span class="tdesc">Thèmes, références et cues musicaux</span></article><article class="tcard"><span class="tnum">30</span><b>Note d'étalonnage</b><span class="tdesc">LUT, contraste et intentions colorimétriques</span></article><article class="tcard"><span class="tnum">31</span><b>Liste de livrables</b><span class="tdesc">Formats, versions et contrôle qualité final</span></article><div class="tdup" aria-hidden="true"><article class="tcard"><span class="tnum">01</span><b>Brief</b><span class="tdesc">Structurez l'idée, les objectifs, le format et les contraintes du projet.</span></article><article class="tcard"><span class="tnum">02</span><b>Logline</b><span class="tdesc">Phrase d'accroche et synopsis du projet</span></article><article class="tcard"><span class="tnum">03</span><b>Traitement</b><span class="tdesc">Développez l'univers, l'approche narrative et les intentions créatives.</span></article><article class="tcard"><span class="tnum">04</span><b>Scénario</b><span class="tdesc">Organisez les scènes et les séquences.</span></article><article class="tcard"><span class="tnum">05</span><b>Analyse</b><span class="tdesc">Analyse scène par scène du scénario</span></article><article class="tcard"><span class="tnum">06</span><b>Découpage</b><span class="tdesc">Préparez les plans et les besoins techniques.</span></article><article class="tcard"><span class="tnum">07</span><b>Storyboard</b><span class="tdesc">Visualisez les intentions de mise en scène.</span></article><article class="tcard"><span class="tnum">08</span><b>Shot List</b><span class="tdesc">Liste technique des plans</span></article><article class="tcard"><span class="tnum">09</span><b>Dépouillement</b><span class="tdesc">Décors, personnages et éléments — feuille AD</span></article><article class="tcard"><span class="tnum">10</span><b>Budget</b><span class="tdesc">Structurez les postes de dépenses prévisionnels.</span></article><article class="tcard"><span class="tnum">11</span><b>Planning</b><span class="tdesc">Organisez les étapes et le calendrier de production.</span></article><article class="tcard"><span class="tnum">12</span><b>Feuille de service</b><span class="tdesc">Feuille de service journalière de tournage</span></article><article class="tcard"><span class="tnum">13</span><b>Besoins de production</b><span class="tdesc">Identifiez les besoins en lieux, studios, matériel, techniciens et prestations.</span></article><article class="tcard"><span class="tnum">14</span><b>Note de casting</b><span class="tdesc">Profils, critères et short-list des comédiens</span></article><article class="tcard"><span class="tnum">15</span><b>Fiche personnage</b><span class="tdesc">Arc, motivation, costume et notes de jeu</span></article><article class="tcard"><span class="tnum">16</span><b>Note de repérage</b><span class="tdesc">Lieux repérés, contraintes et contacts</span></article><article class="tcard"><span class="tnum">17</span><b>Note de décor</b><span class="tdesc">Ambiance, éléments clés et budget décor</span></article><article class="tcard"><span class="tnum">18</span><b>Costumes & maquillage</b><span class="tdesc">Silhouettes, palettes et continuité vestimentaire</span></article><article class="tcard"><span class="tnum">19</span><b>Plan caméra & lumière</b><span class="tdesc">Axes, objectifs, mouvements et lumière</span></article><article class="tcard"><span class="tnum">20</span><b>Plan sonore</b><span class="tdesc">Ambiances, dialogues et design sonore</span></article><article class="tcard"><span class="tnum">21</span><b>Liste d'accessoires</b><span class="tdesc">Accessoires par scène et responsables</span></article><article class="tcard"><span class="tnum">22</span><b>Liste de matériel</b><span class="tdesc">Caméra, grip, électricité et location</span></article><article class="tcard"><span class="tnum">23</span><b>Risques & sécurité</b><span class="tdesc">Risques identifiés, EPI et procédures</span></article><article class="tcard"><span class="tnum">24</span><b>Fiche de continuité</b><span class="tdesc">Scripte, props, costumes et raccords</span></article><article class="tcard"><span class="tnum">25</span><b>Rapport caméra</b><span class="tdesc">Plans tournés, cartes et incidents techniques</span></article><article class="tcard"><span class="tnum">26</span><b>Rapport son</b><span class="tdesc">Prises son, problèmes et fichiers</span></article><article class="tcard"><span class="tnum">27</span><b>Rapport journalier</b><span class="tdesc">Synthèse de journée de production</span></article><article class="tcard"><span class="tnum">28</span><b>Note de montage</b><span class="tdesc">Structure, rythme et intentions de coupe</span></article><article class="tcard"><span class="tnum">29</span><b>Note musicale</b><span class="tdesc">Thèmes, références et cues musicaux</span></article><article class="tcard"><span class="tnum">30</span><b>Note d'étalonnage</b><span class="tdesc">LUT, contraste et intentions colorimétriques</span></article><article class="tcard"><span class="tnum">31</span><b>Liste de livrables</b><span class="tdesc">Formats, versions et contrôle qualité final</span></article></div></div></div>
+
+    <div class="aic rv" role="region" aria-roledescription="carrousel" aria-label="Captures de Produire avec AI">
+      <h3 class="aic-title">Un aperçu de <em>Produire avec AI</em></h3>
+      <div class="aic-stage" tabindex="0">
+        <div class="aic-glow" aria-hidden="true"></div>
+        <figure class="aic-slide" data-pos="0" aria-roledescription="diapositive" aria-label="1 sur 6"><div class="aic-frame"><img src="assets/capture-ai-accueil.jpg" width="1600" height="724" alt="Capture de Produire avec AI : Accueil" draggable="false"></div><figcaption><b>Accueil</b><span>Page d'accueil de Produire avec AI : projets récents, raccourcis et zone de dialogue.</span></figcaption></figure><figure class="aic-slide" data-pos="1" aria-roledescription="diapositive" aria-label="2 sur 6"><div class="aic-frame"><img src="assets/capture-ai-assistant.jpg" width="1600" height="724" alt="Capture de Produire avec AI : Assistant" draggable="false"></div><figcaption><b>Assistant</b><span>L'assistant en mode agent, avec les documents de préproduction dans le menu latéral.</span></figcaption></figure><figure class="aic-slide" data-pos="1" aria-roledescription="diapositive" aria-label="3 sur 6"><div class="aic-frame"><img src="assets/capture-ai-script.jpg" width="1600" height="724" loading="lazy" alt="Capture de Produire avec AI : Script" draggable="false"></div><figcaption><b>Script</b><span>Éditeur de script au format scénario, avec l'assistant à côté.</span></figcaption></figure><figure class="aic-slide" data-pos="1" aria-roledescription="diapositive" aria-label="4 sur 6"><div class="aic-frame"><img src="assets/capture-ai-storyboard.jpg" width="1600" height="724" loading="lazy" alt="Capture de Produire avec AI : Storyboard" draggable="false"></div><figcaption><b>Storyboard</b><span>Panneaux de storyboard organisés par scène.</span></figcaption></figure><figure class="aic-slide" data-pos="1" aria-roledescription="diapositive" aria-label="5 sur 6"><div class="aic-frame"><img src="assets/capture-ai-creative-liste.jpg" width="1600" height="724" loading="lazy" alt="Capture de Produire avec AI : Creative Controls" draggable="false"></div><figcaption><b>Creative Controls</b><span>Choix du format, du genre, de l'émotion et de l'ambiance, en vue liste.</span></figcaption></figure><figure class="aic-slide" data-pos="1" aria-roledescription="diapositive" aria-label="6 sur 6"><div class="aic-frame"><img src="assets/capture-ai-creative-carousel.jpg" width="1600" height="724" loading="lazy" alt="Capture de Produire avec AI : Creative Controls" draggable="false"></div><figcaption><b>Creative Controls</b><span>La même bibliothèque d'ambiances, en vue carrousel.</span></figcaption></figure>
+        <div class="aic-navs"><button type="button" class="aic-nav prev" aria-label="Précédent"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12 4l-6 6 6 6"/></svg></button>
+        <button type="button" class="aic-nav next" aria-label="Suivant"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M8 4l6 6-6 6"/></svg></button></div>
+      </div>
+      <div class="aic-tabs" role="group" aria-label="Choisir une capture"><button type="button" class="aic-tab" aria-label="Accueil"><span>Accueil</span></button><button type="button" class="aic-tab" aria-label="Assistant"><span>Assistant</span></button><button type="button" class="aic-tab" aria-label="Script"><span>Script</span></button><button type="button" class="aic-tab" aria-label="Storyboard"><span>Storyboard</span></button><button type="button" class="aic-tab" aria-label="Ambiances · Liste"><span>Ambiances · Liste</span></button><button type="button" class="aic-tab" aria-label="Ambiances · Carrousel"><span>Ambiances · Carrousel</span></button></div>
+    </div>
+  </div>
+</section>
+
+<!-- WEB & MOBILE -->
+<section id="plateformes" class="plat">
+  <div class="plat-bg" aria-hidden="true"></div>
+  <div class="wrap plat-grid">
+    <div class="plat-copy rv">
+      <span class="plat-eye">Web &amp; mobile</span>
+      <h2>Une seule plateforme, <em>sur tous vos écrans.</em></h2>
+      <p class="plat-lead">Préparez vos projets et explorez la marketplace sur ordinateur. Retrouvez vos recherches, vos demandes et leur suivi sur votre téléphone, où que vous soyez, y compris en repérage ou en tournage.</p>
+      <ul class="plat-list">
+        <li>
+          <span class="pl-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+          <div><b>Version web</b><span>Préproduction, marketplace et Produire avec AI</span></div>
+          <em class="pl-chip on">Prototype disponible</em>
+        </li>
+        <li>
+          <span class="pl-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.4"/><path d="M11 18.5h2"/></svg></span>
+          <div><b>Application mobile</b><span>Recherche, demandes et suivi depuis votre téléphone</span></div>
+          <em class="pl-chip">En préparation</em>
+        </li>
+      </ul>
+    </div>
+
+    <div class="plat-stage rv d1" role="img" aria-label="Aperçu illustratif de l'application mobile Méliès : accueil de la marketplace et assistant Produire avec AI">
+      <div class="ph-ring r1" aria-hidden="true"></div><div class="ph-ring r2" aria-hidden="true"></div>
+
+      <div class="phone back" aria-hidden="true">
+        <div class="ph-island"></div>
+        <div class="ph-screen dark">
+          <div class="pb-top"><img src="assets/symbol.png" alt="" width="152" height="93"><span class="pb-ai">MÉLIÈS <i>AI</i></span></div>
+          <div class="pb-card"><small>PRODUIRE AVEC AI</small><b>Brief · Découpage · Budget</b></div>
+          <div class="pb-bars"><i></i><i></i><i></i></div>
+          <div class="pb-live"><span>ASSISTANT</span><span class="dot">en ligne</span></div>
+          <div class="pb-bubble">Brief : pub 30 s, ambiance chaleureuse, 2 jours de tournage.</div>
+          <div class="pb-tags"><span>Découpage</span><span>Budget</span><span>Besoins</span></div>
+          <div class="pb-prog"><i></i></div>
+        </div>
+      </div>
+
+      <div class="phone front" aria-hidden="true">
+        <div class="ph-island"></div>
+        <div class="ph-screen">
+          <div class="pf-status"><span>9:41</span><span class="pf-sig"><i></i><i></i><i></i></span></div>
+          <div class="pf-head"><img src="assets/symbol.png" alt="" width="152" height="93"><b>Méliès</b></div>
+          <div class="pf-hello">Bonjour</div>
+          <div class="pf-title">Que cherchez-vous ?</div>
+          <div class="pf-search"><span>Studio, matériel, créateur…</span><i><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4-4"/></svg></i></div>
+          <div class="pf-chips"><span class="on">Studios</span><span>Matériel</span><span>Prestataires</span></div>
+          <div class="pf-card">
+            <img src="assets/phone-b.jpg" alt="" width="370" height="280">
+            <div class="pf-info"><b>Studio cyclo</b><small>Sur réservation</small><div class="pf-row"><span><strong>350 TND</strong> par session</span><span>★ 4,8</span></div><div class="pf-btn">Réservez</div></div>
+          </div>
+          <div class="pf-mini"><img src="assets/phone-c.jpg" alt="" width="370" height="280"><div><b>Salle de ciné</b><small>Disponible cette semaine</small></div><span>★ 4,9</span></div>
+          <div class="pf-tab"><i class="on"></i><i></i><i></i><i></i></div>
+        </div>
+      </div>
+
+      <div class="ph-float f1" aria-hidden="true"><span class="ok"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><small>DEMANDE ENVOYÉE</small><b>Studio cyclo · 2 jours</b></div></div>
+      <div class="ph-float f2" aria-hidden="true"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg></span><div><small>SUIVI DES DEMANDES</small><b>Chaque réponse au même endroit</b></div></div>
+      <p class="ph-note">Aperçu illustratif · données fictives</p>
+    </div>
+  </div>
+</section>
+
+<!-- PARCOURS -->
+<section id="parcours" class="paper">
+  <div class="wrap">
+    <div class="center rv"><span class="eyebrow both">05. Le parcours Méliès</span><h2>Du premier brief à <em>la mobilisation des ressources.</em></h2><p class="lead">Un parcours conçu pour rapprocher la préparation d'un projet de sa réalisation.</p></div>
+    <div class="stepper rv">
+      <div class="steps" role="tablist" aria-label="Étapes du parcours"><button class="step" role="tab" aria-selected="true" data-step="0"><span class="n">1</span><span><b>Décrire</b><small>Brief</small></span></button><button class="step" role="tab" aria-selected="false" data-step="1"><span class="n">2</span><span><b>Préparer</b><small>Documents de préproduction</small></span></button><button class="step" role="tab" aria-selected="false" data-step="2"><span class="n">3</span><span><b>Identifier</b><small>Besoins humains, techniques, logistiques</small></span></button><button class="step" role="tab" aria-selected="false" data-step="3"><span class="n">4</span><span><b>Découvrir</b><small>Ressources de la marketplace</small></span></button><button class="step" role="tab" aria-selected="false" data-step="4"><span class="n">5</span><span><b>Connecter</b><small>Demandes et réponses</small></span></button></div>
+      <div class="screen" aria-live="polite"><div class="s on"><span class="state">Aperçu du parcours</span><h3>Décrire</h3><p>Le demandeur présente son idée, son format, ses objectifs et ses contraintes.</p><div class="scr-box"><div class="row"><span>Type</span><b>Publicité</b></div><div class="row"><span>Durée</span><b>30 s</b></div><div class="row"><span>Lieu</span><b>Sfax</b></div><div class="row"><span>Ambiance</span><b>Chaleureuse, lumineuse</b></div></div></div><div class="s"><span class="state">Étape portée par Produire avec AI · en cours d'intégration</span><h3>Préparer</h3><p>Produire avec AI accompagne la création des documents de préproduction.</p><div class="scr-box"><div class="row"><span>Traitement</span><b>✦</b></div><div class="row"><span>Scénario</span><b>✦</b></div><div class="row"><span>Découpage</span><b>✦</b></div><div class="row"><span>Storyboard</span><b>✦</b></div></div></div><div class="s"><span class="state">Étape portée par Produire avec AI · en cours d'intégration</span><h3>Identifier</h3><p>Les informations du projet permettent de structurer les besoins humains, techniques et logistiques.</p><div class="scr-box"><div class="row"><span>Équipe</span><b>Cadreur · Ingénieur son</b></div><div class="row"><span>Matériel</span><b>Caméra cinéma · Kit lumière</b></div><div class="row"><span>Lieu</span><b>Studio</b></div></div></div><div class="s"><span class="state">Objectif du PoC</span><h3>Découvrir</h3><p>Le demandeur explore les ressources proposées sur la marketplace.</p><div class="scr-box"><div class="row"><span>Studio cyclo</span><b>Sfax</b></div><div class="row"><span>Kit lumière LED</span><b>Sfax</b></div><div class="row"><span>Chef opérateur</span><b>Tunis</b></div></div></div><div class="s"><span class="state">Aperçu du parcours</span><h3>Connecter</h3><p>Il envoie des demandes aux offreurs et suit les réponses.</p><div class="scr-box"><div class="row"><span>Statut</span><b>Envoyée</b></div><div class="row"><span>Dates</span><b>12 – 14 déc.</b></div><div class="row"><span>Réponse</span><b>En attente du prestataire</b></div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- DIFFERENCE -->
+<section id="difference">
+  <div class="wrap">
+    <div class="center rv"><span class="eyebrow both">06. Notre différence</span><h2>Une plateforme verticale. <em>Un écosystème connecté.</em></h2><p class="lead">Méliès ne se limite pas à un annuaire de prestataires ou à un outil de génération de contenu. Sa différenciation repose sur la combinaison de trois éléments :</p></div>
+    <div class="dcards"><article class="dcard rv d1"><span class="dn">1</span><h3>Une spécialisation audiovisuelle</h3><p>Les catégories, métiers, spécialités, documents et parcours sont structurés autour des réalités de la production audiovisuelle.</p><p class="dq">L'objectif est de proposer une expérience adaptée aux besoins des producteurs, studios, loueurs, techniciens et créateurs.</p></article><article class="dcard rv d2"><span class="dn">2</span><h3>La connexion entre préproduction et marketplace</h3><p>Les outils de préproduction et la recherche de ressources ne sont pas conçus comme deux expériences indépendantes.</p><p class="dq">Méliès vise à relier les documents du projet aux besoins qu'ils font émerger, puis à la recherche des ressources correspondantes.</p></article><article class="dcard rv d3"><span class="dn">3</span><h3>Un écosystème à deux côtés</h3><p>La plateforme répond simultanément aux besoins des demandeurs et des offreurs.</p><p class="dq">Plus le catalogue de ressources s'enrichit et plus les projets sont structurés, plus Méliès peut améliorer la pertinence de la découverte et de la mise en relation.</p></article></div>
+    <div class="advbox rv">
+      <h3>Notre avantage concurrentiel</h3>
+      <p>La combinaison d'une expertise métier audiovisuelle, d'une marketplace verticale, d'une structuration spécialisée des ressources et d'une IA intégrée au workflow de préproduction constitue l'avantage que Méliès cherche à construire.</p>
+      <p class="adv-2">Cet avantage sera renforcé par la qualité des données, la densité du catalogue, l'activité des utilisateurs et l'amélioration continue du matching.</p>
+    </div>
+  </div>
+</section>
+
+<!-- INNOVATION -->
+<section id="innovation" class="paper">
+  <div class="wrap">
+    <div class="center rv"><span class="eyebrow both">07. Innovation</span><h2>Transformer la préparation audiovisuelle <em>en besoins exploitables.</em></h2><p class="lead">L'innovation de Méliès repose sur la continuité entre trois étapes :</p></div>
+    <div class="flow rv"><span>Préparer</span><i>→</i><span>Structurer</span><i>→</i><span>Connecter</span></div>
+    <div class="icards"><article class="icard rv d1"><svg class="ic" viewBox="0 0 24 24"><use href="#i-spark1"/></svg><h3>Intelligence artificielle spécialisée</h3><p>Un agent conçu autour des documents et étapes de la préproduction audiovisuelle, plutôt qu'un assistant généraliste.</p></article><article class="icard rv d2"><svg class="ic" viewBox="0 0 24 24"><use href="#i-spark2"/></svg><h3>Structuration des besoins</h3><p>Les informations d'un projet doivent permettre d'identifier les ressources humaines, matérielles et logistiques nécessaires.</p></article><article class="icard rv d3"><svg class="ic" viewBox="0 0 24 24"><use href="#i-spark3"/></svg><h3>Matching entre projets et ressources</h3><p>L'objectif est de rapprocher les besoins structurés des ressources référencées sur la marketplace.</p></article><article class="icard rv d4"><svg class="ic" viewBox="0 0 24 24"><use href="#i-spark4"/></svg><h3>Une base de données métier</h3><p>La classification des ressources par catégories, métiers et spécialités vise à améliorer la recherche et la pertinence des correspondances.</p></article></div>
+  </div>
+</section>
+
+<!-- ECHELLE -->
+<section id="echelle">
+  <div class="wrap">
+    <div class="center rv"><span class="eyebrow both">08. Pourquoi Méliès peut changer d'échelle</span><h2>Construit en Tunisie. <em>Pensé pour les écosystèmes audiovisuels internationaux.</em></h2><p class="lead">Méliès est conçu comme une plateforme SaaS web et mobile dont le modèle peut être déployé progressivement sur plusieurs marchés.</p></div>
+    <div class="scale">
+      <article class="scol rv"><h3>Scalabilité du produit</h3><ul class="ticks"><li>Une plateforme numérique accessible sur web et mobile.</li><li>Des fonctionnalités modulaires pour les demandeurs et les offreurs.</li><li>Une architecture et une structure de données conçues pour évoluer.</li><li>Des workflows applicables à différents formats audiovisuels : publicité, cinéma, documentaire, photographie, vidéo corporate et contenus digitaux.</li></ul></article>
+      <article class="scol rv d1"><h3>Scalabilité commerciale</h3><ul class="ticks"><li>Plusieurs segments de clientèle : producteurs, agences, entreprises, studios, loueurs et freelances.</li><li>Des abonnements adaptés aux différents profils.</li><li>Une offre gratuite pour faciliter l'entrée dans l'écosystème.</li><li>Des abonnements premium, des offres groupées et des crédits IA.</li></ul></article>
+      <article class="scol rv d2"><h3>Scalabilité géographique</h3><ol class="phases">
+        <li><b>Phase 1 — Tunisie</b><span>Valider le produit, développer le catalogue et tester les usages auprès des professionnels.</span></li>
+        <li><b>Phase 2 — Marchés francophones</b><span>Adapter la plateforme aux besoins et aux spécificités des écosystèmes audiovisuels francophones.</span></li>
+        <li><b>Phase 3 — International</b><span>Étendre le modèle à d'autres marchés après validation de l'adoption, de la rétention et de la viabilité économique.</span></li></ol></article>
+    </div>
+    <div class="growth rv"><h3>Une croissance portée par les deux côtés du marché.</h3><p>Davantage de ressources référencées enrichissent le choix des demandeurs. Davantage de projets et de demandes peuvent créer de nouvelles opportunités pour les offreurs.</p><p class="sc-gr2">Cette dynamique constitue le potentiel de croissance de la marketplace, à confirmer par les résultats des pilotes.</p></div>
+  </div>
+</section>
+
+<!-- TARIFS -->
+<section id="tarifs" class="paper">
+  <div class="wrap center">
+    <div class="rv">
+      <span class="eyebrow both">09. Modèle économique</span>
+      <h2>Un abonnement <em>SaaS</em></h2>
+      <p class="lead">Méliès adopte un modèle SaaS fondé sur les abonnements et les fonctionnalités, complété par des crédits d'utilisation pour Produire avec AI.</p>
+      <p class="lead lead2">Les professionnels paient pour accéder aux outils et services de la plateforme. Les transactions entre demandeurs et offreurs ne sont pas soumises à une commission Méliès.</p>
+      <div class="toggle" role="tablist"><button role="tab" aria-selected="true" data-plan="mk">Marketplace</button><button role="tab" aria-selected="false" data-plan="ai">Produire avec AI</button></div>
+    </div>
+    <div class="plans three" id="pl-mk" role="tabpanel">
+      <div class="plan"><h3>Freelancer</h3><div class="price">19 <small>TND / <span>mois</span></small></div><p>Pour les techniciens, créateurs et prestataires indépendants.</p></div>
+      <div class="plan feat"><span class="badge">Studios</span><h3>Studio</h3><div class="price">29 <small>TND / <span>mois</span></small></div><p>Pour les studios et loueurs qui souhaitent valoriser leurs ressources et organiser leurs demandes.</p></div>
+      <div class="plan"><h3>Entreprise</h3><div class="price">89 <small>TND / <span>mois</span></small></div><p>Pour les structures qui gèrent plusieurs ressources ou équipes.</p></div>
+    </div>
+    <div class="plans five" id="pl-ai" role="tabpanel" hidden>
+      <div class="plan"><h3>Basic</h3><div class="price">Gratuit</div><p>Pour découvrir l'agent et ses premiers usages.</p></div>
+      <div class="plan"><h3>Étudiant</h3><div class="price">9 <small>TND / <span>mois</span></small></div><p>Pour les étudiants et jeunes créateurs.</p></div>
+      <div class="plan"><h3>Plus</h3><div class="price">19 <small>TND / <span>mois</span></small></div><p>Pour les utilisateurs individuels réguliers.</p></div>
+      <div class="plan feat"><span class="badge">Pro</span><h3>Pro</h3><div class="price">49 <small>TND / <span>mois</span></small></div><p>Pour les professionnels.</p></div>
+      <div class="plan"><h3>Max</h3><div class="price">199 <small>TND / <span>mois</span></small></div><p>Pour les usages intensifs.</p></div>
+    </div>
+    <div class="extras rv">
+      <div class="prime"><div><b>Méliès Prime</b><br><span>Associez un abonnement Marketplace à Produire avec AI et bénéficiez de 20 % de réduction sur l'abonnement IA ajouté.</span></div></div>
+      <div class="prime"><div><b>Crédits par projet</b><br><span>Les utilisateurs peuvent également acheter des crédits pour accéder à certains usages IA sans nécessairement souscrire à un abonnement mensuel.</span></div></div>
+    </div>
+    <div class="why rv"><h3>Pourquoi ce modèle ?</h3><ul class="ticks cols"><li>Des revenus récurrents grâce aux abonnements.</li><li>Des offres adaptées à plusieurs catégories d'utilisateurs.</li><li>Une vente croisée entre marketplace et intelligence artificielle.</li><li>Des crédits pour les besoins ponctuels.</li><li>Aucun prélèvement de commission sur les transactions entre les utilisateurs.</li></ul></div>
+    <p class="fine">Tarifs prévisionnels, susceptibles d'évoluer avant le lancement commercial.</p>
+  </div>
+</section>
+
+<!-- AVANCEMENT -->
+<section id="avancement" class="dark">
+  <div class="wrap">
+    <div class="center rv"><span class="eyebrow both">10. Avancement</span><h2>Nous construisons. Nous testons. <em>Nous validons.</em></h2><p class="lead">Méliès est en développement. Notre priorité est de transformer le prototype actuel en une plateforme intégrée, testée avec les professionnels de l'audiovisuel.</p></div>
+    <h3 class="sub-t rv">Premiers signaux du marché</h3>
+    <div class="stats">
+      <div class="stat rv"><b data-count="27">27</b><span>réponses à notre questionnaire auprès de professionnels de l'audiovisuel</span></div>
+      <div class="stat rv d1"><b data-count="10">10</b><span>studios ayant exprimé verbalement leur intérêt</span></div>
+      <div class="stat rv d2"><b data-count="17">17</b><span>prestataires ayant exprimé verbalement leur intérêt</span></div>
+    </div>
+    <p class="honest rv">Ces chiffres représentent des signaux exploratoires. Ils ne constituent ni des contrats signés, ni des clients payants, ni du chiffre d'affaires.</p>
+    <h3 class="sub-t rv">État du produit</h3>
+    <div class="prod rv">
+      <div class="pcard"><b>Frontend Angular / TypeScript</b><div class="bar-p" role="img" aria-label="80 %"><i style="width:80%"></i></div><span>environ 80 % d'avancement</span></div>
+      <div class="pcard"><b>Backend Java / Spring Boot</b><div class="bar-p" role="img" aria-label="40 %"><i style="width:40%"></i></div><span>environ 40 % d'avancement</span></div>
+      <div class="pcard"><b>Produire avec AI</b><span>Interface visible dans le prototype ; intégration aux modèles de langage à réaliser.</span></div>
+      <div class="pcard"><b>Matching</b><span>Connexion entre les besoins de production et les ressources de la marketplace à développer et valider.</span></div>
+    </div>
+    <h3 class="sub-t rv">Notre feuille de route</h3>
+    <div class="road rv">
+      <div class="ms"><small>M1–M2</small><b>Fondations</b><span>Architecture, cloud et spécifications.</span></div>
+      <div class="ms"><small>M3–M4</small><b>Marketplace</b><span>Profils, ressources et demandes.</span></div>
+      <div class="ms"><small>M5–M6</small><b>Intelligence artificielle</b><span>Intégration des modèles de langage et génération de documents.</span></div>
+      <div class="ms"><small>M7–M8</small><b>Matching</b><span>Connexion entre les besoins et les ressources.</span></div>
+      <div class="ms"><small>M9–M10</small><b>Qualité</b><span>Tests, sécurité, corrections et optimisation.</span></div>
+      <div class="ms"><small>M11–M12</small><b>Pilote</b><span>Tests avec les professionnels et validation des usages.</span></div>
+    </div>
+    <p class="fine rv">Calendrier indicatif de développement sur 12 mois.</p>
+  </div>
+</section>
+
+<!-- EQUIPE -->
+<section id="equipe">
+  <div class="wrap">
+    <div class="center rv">
+      <span class="eyebrow both">L'équipe</span>
+      <h2>Le cinéma et <em>l'ingénierie</em>, réunis.</h2>
+      <p class="lead">Une équipe pluridisciplinaire qui réunit des expertises en audiovisuel, en ingénierie logicielle, en intelligence artificielle, en développement web et en marketing.</p>
+    </div>
+    <div class="team">
+      <article class="person lead-p rv"><div class="avatar"><img src="assets/team-azmi.jpg" alt="Mohamed Azmi Heni" width="240" height="240" loading="lazy" decoding="async"></div><h3>Mohamed Azmi Heni</h3><div class="role">CEO · <span>Cofondateur</span></div></article>
+      <article class="person lead-p rv d1"><div class="avatar"><img src="assets/team-charfi.jpg" alt="Mohamed Charfi" width="240" height="240" loading="lazy" decoding="async"></div><h3>Mohamed Charfi</h3><div class="role">CTO · <span>Cofondateur</span></div></article>
+      <article class="person rv d3"><div class="avatar"><img src="assets/team-emna.jpg" alt="Emna El Abed" width="240" height="240" loading="lazy" decoding="async"></div><h3>Emna El Abed</h3><div class="role">Responsable développement</div></article>
+      <article class="person rv"><div class="avatar"><img src="assets/team-youssef.jpg" alt="Youssef Saibi" width="240" height="240" loading="lazy" decoding="async"></div><h3>Youssef Saibi</h3><div class="role">Développement web</div></article>
+      <article class="person rv d2"><div class="avatar"><img src="assets/team-amine.jpg" alt="Amine Dammak" width="240" height="240" loading="lazy" decoding="async"></div><h3>Amine Dammak</h3><div class="role">Ingénieur IA / ML</div></article>
+      <article class="person rv d3"><div class="avatar"><img src="assets/team-imen.jpg" alt="Imen Tounakti" width="240" height="240" loading="lazy" decoding="async"></div><h3>Imen Tounakti</h3><div class="role">Marketing</div></article>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="paper">
+  <div class="wrap">
+    <div class="center rv"><span class="eyebrow both">FAQ</span><h2>Vos questions, <em>nos réponses.</em></h2></div>
+    <div class="faq rv">
+      <details open><summary>Qu'est-ce que Méliès ?</summary><p>Méliès est une plateforme SaaS audiovisuelle accessible sur le web et mobile. Elle connecte les demandeurs qui ont besoin de produire des contenus aux offreurs qui proposent les studios, équipements, espaces et services nécessaires.</p><p>Elle intègre une marketplace audiovisuelle et un agent IA dédié à la préproduction.</p></details>
+      <details><summary>Qui peut utiliser Méliès ?</summary><p>Les producteurs, réalisateurs, sociétés de production, agences, entreprises, marques, photographes, vidéastes, créateurs, studios, loueurs d'équipements, techniciens, freelances et prestataires audiovisuels.</p></details>
+      <details><summary>Je suis un demandeur. Que puis-je faire sur Méliès ?</summary><p>Vous pouvez découvrir les ressources audiovisuelles, consulter les profils des prestataires, préparer votre projet avec Produire avec AI et envoyer des demandes de réservation.</p></details>
+      <details><summary>Je suis un offreur. Comment rejoindre Méliès ?</summary><p>Vous pouvez manifester votre intérêt auprès de notre équipe pour présenter votre studio, votre matériel, votre espace ou vos services professionnels.</p></details>
+      <details><summary>Produire avec AI remplace-t-il les professionnels de l'audiovisuel ?</summary><p>Non. Produire avec AI est conçu comme un outil d'assistance à la préproduction. Il accompagne les utilisateurs dans la préparation des documents, sans remplacer leur expertise ni leurs décisions créatives.</p></details>
+      <details><summary>La plateforme est-elle déjà disponible ?</summary><p>Méliès est en cours de développement. Le prototype présente une partie des interfaces. L'intégration de l'IA et la connexion complète entre la préproduction et la marketplace font partie des objectifs du PoC.</p></details>
+      <details><summary>Méliès prélève-t-il une commission sur les réservations ?</summary><p>Non. Le modèle économique envisagé repose sur les abonnements, les offres groupées et les crédits IA, sans commission sur les transactions entre demandeurs et offreurs.</p></details>
+      <details><summary>Où se trouve Méliès ?</summary><p>Méliès Production Technologies est basée à Sfax, en Tunisie.</p></details>
+      </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <div class="wrap grid">
+    <div class="rv">
+      <span class="eyebrow">13. Contact</span>
+      <h2>Votre prochain projet <em>commence ici.</em></h2>
+      <p class="lead">Vous avez un projet audiovisuel à réaliser ? Vous proposez des ressources professionnelles ? Vous souhaitez participer à nos tests pilotes ?</p>
+      <p class="join">Rejoignez l'écosystème Méliès.</p>
+      <div class="cinfo">
+        <div><svg class="ic"><use href="#i-phone"/></svg><a href="tel:+21624349288">+216 24 349 288</a></div>
+        <div><svg class="ic"><use href="#i-mail"/></svg><a href="mailto:meliesproductiontechnologies@gmail.com">meliesproductiontechnologies@gmail.com</a></div>
+        <div><svg class="ic"><use href="#i-mail"/></svg><a href="mailto:contact@melies.tn" data-email>contact@melies.tn</a></div>
+        <div><svg class="ic"><use href="#i-pin"/></svg><span>Sfax, Tunisie</span></div>
+      </div>
+    </div>
+    <form class="f rv d1" id="contactForm" novalidate>
+      <div class="two">
+        <label><span>Nom</span><input name="name" required autocomplete="name"></label>
+        <label><span>Email</span><input name="email" type="email" required autocomplete="email"></label>
+      </div>
+      <label><span>Vous êtes</span>
+        <select name="profile" id="fprofile"><option value="Demandeur">Demandeur (producteur, réalisateur, créateur…)</option><option value="Offreur">Offreur (studio, matériel, technicien…)</option><option value="Partenaire">Partenaire / institution</option><option value="Autre">Autre</option></select></label>
+      <label><span>Message</span><textarea name="message" required></textarea></label>
+      <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn btn-gold" type="submit"><span>Envoyer le message</span><svg><use href="#i-arrow"/></svg></button>
+      <div class="status" id="formStatus" role="status"></div>
+      <div class="consent">Vos données servent uniquement à répondre à votre demande.</div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><img src="assets/logo-company.png" alt="Méliès Production Technologies" width="118" height="56"><p>La plateforme SaaS audiovisuelle qui connecte les projets aux ressources nécessaires pour les réaliser.</p></div>
+      <div><h3>Produit</h3><ul><li><a href="#solution">La solution</a></li><li><a href="#marketplace">Marketplace</a></li><li><a href="#ia">Produire avec AI</a></li><li><a href="#parcours">Le parcours</a></li><li><a href="#tarifs">Tarifs</a></li></ul></div>
+      <div><h3>Écosystème</h3><ul><li><a href="#solution" data-goto="dem">Un demandeur</a></li><li><a href="#solution" data-goto="off">Un offreur</a></li></ul></div>
+      <div><h3>Entreprise</h3><ul><li><a href="#avancement">Avancement</a></li><li><a href="#equipe">Équipe</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">Contact</a></li></ul></div>
+    </div>
+    <div class="fbot"><span>© 2026 Méliès Production Technologies · SARL</span><span>Easily Create.</span></div>
+  </div>
+</footer>
+<button class="totop" id="totop" aria-label="Haut de page"><svg width="22" height="22"><use href="#i-up"/></svg></button>
+<script src="assets/main.js?v=31"></script>
+</body>
+</html>
